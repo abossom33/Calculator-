@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\#10 Project 1 Calculator.obj",
+            "outputs": [
+                "x64\\Debug\\#10 Project 1 Calculator.cpp.obj.dt.module.json",
+                "x64\\Debug\\#10 Project 1 Calculator.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
